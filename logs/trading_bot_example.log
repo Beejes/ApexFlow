@@ -1,0 +1,73 @@
+2026-06-09 15:42:10 - bot.client - INFO - Binance client initialized
+2026-06-09 15:42:10 - bot.orders - INFO - OrderManager initialized
+2026-06-09 15:42:10 - bot.validators - INFO - Symbol validated: BTCUSDT
+2026-06-09 15:42:10 - bot.validators - INFO - Side validated: BUY
+2026-06-09 15:42:10 - bot.validators - INFO - Order type validated: MARKET
+2026-06-09 15:42:10 - bot.validators - INFO - Quantity validated: 0.01
+2026-06-09 15:42:10 - bot.validators - INFO - MARKET order - price not required
+2026-06-09 15:42:11 - bot.client - INFO - Placing MARKET BUY order for 0.01 BTCUSDT
+2026-06-09 15:42:11 - bot.client - INFO - Sending POST request to /fapi/v1/order with params: SIGNED REQUEST
+2026-06-09 15:42:12 - bot.client - INFO - POST /fapi/v1/order - Status: 200
+2026-06-09 15:42:12 - bot.client - DEBUG - Response: {
+  "clientOrderId": "123456789",
+  "cumQty": "0.01",
+  "cumQuote": "432.50",
+  "executedQty": "0.01",
+  "orderId": 3332654455,
+  "avgPrice": "43250.50",
+  "origQty": "0.01",
+  "price": "0",
+  "reduceOnly": false,
+  "side": "BUY",
+  "positionSide": "LONG",
+  "status": "FILLED",
+  "stopPrice": "0",
+  "closePosition": false,
+  "symbol": "BTCUSDT",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "origType": "MARKET",
+  "activatePrice": null,
+  "priceRate": null,
+  "updateTime": 1718005332123,
+  "time": 1718005331967,
+  "isWorking": true
+}
+2026-06-09 15:42:12 - bot.client - INFO - Order placed successfully. Order ID: 3332654455
+================================================================================
+2026-06-09 15:45:23 - bot.client - INFO - Binance client initialized
+2026-06-09 15:45:23 - bot.orders - INFO - OrderManager initialized
+2026-06-09 15:45:23 - bot.validators - INFO - Symbol validated: ETHUSDT
+2026-06-09 15:45:23 - bot.validators - INFO - Side validated: SELL
+2026-06-09 15:45:23 - bot.validators - INFO - Order type validated: LIMIT
+2026-06-09 15:45:23 - bot.validators - INFO - Quantity validated: 1.5
+2026-06-09 15:45:23 - bot.validators - INFO - Price validated: 2000.0
+2026-06-09 15:45:24 - bot.client - INFO - Placing LIMIT SELL order for 1.5 ETHUSDT
+2026-06-09 15:45:24 - bot.client - INFO - Sending POST request to /fapi/v1/order with params: SIGNED REQUEST
+2026-06-09 15:45:25 - bot.client - INFO - POST /fapi/v1/order - Status: 200
+2026-06-09 15:45:25 - bot.client - DEBUG - Response: {
+  "clientOrderId": "987654321",
+  "cumQty": "0",
+  "cumQuote": "0",
+  "executedQty": "0",
+  "orderId": 3332654456,
+  "avgPrice": "0",
+  "origQty": "1.5",
+  "price": "2000",
+  "reduceOnly": false,
+  "side": "SELL",
+  "positionSide": "SHORT",
+  "status": "NEW",
+  "stopPrice": "0",
+  "closePosition": false,
+  "symbol": "ETHUSDT",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "origType": "LIMIT",
+  "activatePrice": null,
+  "priceRate": null,
+  "updateTime": 1718005525340,
+  "time": 1718005524654,
+  "isWorking": true
+}
+2026-06-09 15:45:25 - bot.client - INFO - Order placed successfully. Order ID: 3332654456

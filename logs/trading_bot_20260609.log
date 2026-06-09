@@ -1,0 +1,29 @@
+2026-06-09 14:33:20 - bot.validators - INFO - Symbol validated: BTCUSDT
+2026-06-09 14:33:20 - bot.validators - INFO - Symbol validated: ETHUSDT
+2026-06-09 14:33:20 - bot.validators - INFO - Symbol validated: BNBUSDT
+2026-06-09 14:33:20 - bot.validators - INFO - Symbol validated: XRPUSDT
+2026-06-09 14:33:20 - bot.validators - INFO - Symbol validated: SOLUSDT
+2026-06-09 14:33:20 - bot.validators - INFO - Symbol validated: BTCUSDT
+2026-06-09 14:33:20 - __main__ - INFO - Symbol validation demo completed
+2026-06-09 14:33:20 - bot.validators - INFO - Symbol validated: BTCUSDT
+2026-06-09 14:33:20 - bot.validators - INFO - Side validated: BUY
+2026-06-09 14:33:20 - bot.validators - INFO - Order type validated: MARKET
+2026-06-09 14:33:20 - bot.validators - INFO - Quantity validated: 0.01
+2026-06-09 14:33:20 - bot.validators - INFO - MARKET order - price not required
+2026-06-09 14:33:20 - bot.validators - INFO - Symbol validated: ETHUSDT
+2026-06-09 14:33:20 - bot.validators - INFO - Side validated: SELL
+2026-06-09 14:33:20 - bot.validators - INFO - Order type validated: LIMIT
+2026-06-09 14:33:20 - bot.validators - INFO - Quantity validated: 1.5
+2026-06-09 14:33:20 - bot.validators - INFO - Price validated: 2000.0
+2026-06-09 14:33:20 - bot.validators - INFO - Symbol validated: BTCUSDT
+2026-06-09 14:33:20 - bot.validators - INFO - Symbol validated: BTCUSDT
+2026-06-09 14:33:20 - bot.validators - INFO - Side validated: BUY
+2026-06-09 14:33:20 - bot.validators - INFO - Order type validated: MARKET
+2026-06-09 14:33:20 - bot.validators - INFO - Symbol validated: BTCUSDT
+2026-06-09 14:33:20 - bot.validators - INFO - Side validated: BUY
+2026-06-09 14:33:20 - bot.validators - INFO - Order type validated: LIMIT
+2026-06-09 14:33:20 - bot.validators - INFO - Quantity validated: 0.01
+2026-06-09 14:33:20 - __main__ - INFO - Validation demo completed
+2026-06-09 14:33:20 - bot.client - INFO - Binance client initialized
+2026-06-09 14:33:20 - bot.orders - INFO - OrderManager initialized
+2026-06-09 14:33:20 - __main__ - INFO - Order formatting demo completed
